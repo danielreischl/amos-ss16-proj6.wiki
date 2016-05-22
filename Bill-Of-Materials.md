@@ -29,4 +29,3 @@
 |Sqlite3 |	3.8.2	| SQLite Public Domain License |
 |gunicorn	|19.0.5	|MIT License|
 |Ubuntu server|	16.04	|Creative Commons - Attribution Share Alike|
-|gettext |	0.19.7 |	GNU GPL, GNU LGPL, GNU FDL |
