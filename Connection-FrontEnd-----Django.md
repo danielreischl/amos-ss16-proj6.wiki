@@ -9,7 +9,7 @@ Z = Requested Iteration
 Requestable Values:
 
 * **amountOfCarriers** (amount of carriers-> X,Y,Z have to be set but values don't matter)
-* **lastIteration** (last Iteration of a carrier at a specific session -> Iteration has to be set but value doesn't matter)
+* **lastIteration** (last Iteration of a carrier at a specific session -> Iteration have to be set but value doesn't matter)
 * **energyConsumptionAverage** (average energy consumption of a carrier at a specific session and iteration)
 * **speedAverage** (averagespeed of a carrier at a specific session and iteration)
 * **energyConsumptionTotal** (total energy consumption of a carrier at a specific session and iteration)
