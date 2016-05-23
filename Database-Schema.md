@@ -2,7 +2,8 @@
 
 ## Database Table 1: Timestamp Data
 **This table stores all the relevant data for every data point recorded by the sensors**
-| Name | Field Type | Description |
+
+| Name | Data Type | Description |
 | --- | --- | ---| 
 | id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)|
 |session | Integer | Integer of the current session in which a carrier is in the system|
