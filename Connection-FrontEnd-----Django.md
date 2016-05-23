@@ -2,8 +2,6 @@ The Frontend (Client) can retreive data from django and the database by REST. Th
 
 `django/helloWorld/values?session=X&carrier=Y&iteration=Z&value=requestedValue`
 
-_Currently just the following values can be received. In the future, requesting csv export will be added._
-
 X = Requested Session
 Y = The requested Carrier
 Z = The Requested Iteration
@@ -17,6 +15,9 @@ Requestable Values:
 * **energyConsumptionTotal** (total energy consumption of a carrier at a specific session and iteration)
 * **accelerationAverage** (average acceleration of a carrier at a specific session and iteration)
 * **currentSession** (current session -> Iteration,Carrier and Session has to be set but values don't matter)
+
+At the moment just these values can be received. In the future, requesting csv export will be added._
+
 
 ### How to test it locally without building the whole project
 
