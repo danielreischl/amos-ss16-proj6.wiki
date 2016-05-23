@@ -14,3 +14,5 @@ Requestable Values:
 * energyConsumptionTotal (total energy consumption of a carrier at a specific session and iteration)
 * accelerationAverage (average acceleration of a carrier at a specific session and iteration)
 * currentSession (current session -> Iteration,Carrier and Session has to be set but values don't matter)
+
+### How to test it locally
