@@ -16,7 +16,7 @@ Requestable Values:
 * **accelerationAverage** (average acceleration of a carrier at a specific session and iteration)
 * **currentSession** (current session -> Iteration,Carrier and Session has to be set but values don't matter)
 
-At the moment just these values can be received. In the future, requesting csv export will be added._
+_At the moment just these values can be received. In the future, requesting csv export will be added._
 
 
 ### How to test it locally without building the whole project
