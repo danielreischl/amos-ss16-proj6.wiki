@@ -20,6 +20,10 @@ The data is compressed directly after mapping it to the carriers and before expo
 
 After mapping to the carrier the data for every  time stamp has the following structure. This is a short example how the data could look like for a carrier X:
 
+| Name | Data Type | Description |
+| --- | --- | ---| 
+| id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)|
+
 | time (in ms) | Position Absolute (in mm) | Energy consumption (in W) | Drive |
 | --- | --- | --- |
 | 0 | 10.213 | 42.111 | 1 |
