@@ -1,10 +1,9 @@
 # Database Tables
 
 ## Database Table 1: Timestamp Data
-
+**This table stores all the relevant data for every data point recorded by the sensors**
 | Name | Field Type | Description |
 | --- | --- | ---| 
-| timestampdata |---| This table stores all the relevant data for every data point recorded by the sensors |
 | id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)|
 |session | Integer | Integer of the current session in which a carrier is in the system|
 |carrier | Integer | Integer that identifies the carrier|
@@ -18,14 +17,15 @@
 
 
 ## Database Table 2: Iteration Data
+**This table stores all the data that is calculated over the course of one iteration (sums and averages)**
 
-iteration data | --- | This table stores all the data that is calculated over the course of one iteration (sums and averages)
-Name | Data Type | Description
-id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)
-session | Integer | Integer of the current session in which a carrier is in the system
-carrier | Integer | Integer that identifies the carrier
-iteration | Integer | Integer of the current Iteration in which a carrier is in the system
-speedAverage | Float | The average speed of a carrier in one iteration
-accelerationAverage | Float | The average acceleration of a carrier in one iteration
-energyConsumptionTotal | Float | The total energy Consumption of a carrier in one iteration
-energyConsumptionAverage | Float | The average energy Consumption of a carrier in one iteration
+|Name | Data Type | Description|
+| --- | --- | --- |
+|id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)|
+|session | Integer | Integer of the current session in which a carrier is in the system|
+|carrier | Integer | Integer that identifies the carrier|
+|iteration | Integer | Integer of the current Iteration in which a carrier is in the system|
+|speedAverage | Float | The average speed of a carrier in one iteration|
+|accelerationAverage | Float | The average acceleration of a carrier in one iteration|
+|energyConsumptionTotal | Float | The total energy Consumption of a carrier in one iteration|
+|energyConsumptionAverage | Float | The average energy Consumption of a carrier in one iteration|
