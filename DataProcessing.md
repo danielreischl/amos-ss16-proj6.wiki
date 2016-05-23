@@ -24,7 +24,7 @@ After mapping to the carrier the data for every  time stamp has the following st
 | --- | --- | ---| 
 | id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)|
 
-| time (in ms) | Position Absolute (in mm) | Energy consumption (in W) | Drive |
+| time in ms | Position Absolute in mm | Energy consumption in W | Drive |
 | --- | --- | --- |
 | 0 | 10.213 | 42.111 | 1 |
 | 1 | 11.234 | 40.111 | 1 |
