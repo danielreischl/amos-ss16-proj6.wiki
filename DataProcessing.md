@@ -1,19 +1,17 @@
 ## 1. Files
 #### compressInitialData.py
-This script simulates all sensors of the production system, that are pushing their data for each timestamp to the processing unit. 
+This script simulates all sensors of the production system, that are pushing their data for each timestamp to the processing unit. This script also serves the purpose of being the processing unit. It maps the drive data to different carriers. Once a carrier has passed through the production line, its data is compressed for size reduction and is exported as cvs file. Details on the data compression can be found in "2. Compress Data".
 
-This script also serves the purpose of being the processing unit. It maps the drive data to different carriers.
+Input: CSV file with the following structure (ms; energy1;...;energyX; pos1;...;posX) (x = Amount of Drives)
 
-The script calls depending on the amount of drives and waitTime the CompressingAlgorithm all x seconds
-
-**Input: CSV file with the following structure (ms; energy1;...;energyX; pos1;...;posX) (x = Amount of Drives)**
-
-**Output: CSV file for each carrier in each iteration with the following structure (time; posAbsolute; energy; drive) and the following name Session_X_Carrier_X_Iteration_X.csv**
+Output: CSV file for each carrier in each iteration with the following structure (time; posAbsolute; energy; drive) and the following name Session_X_Carrier_X_Iteration_X.csv
 
 #### writeCarrierDataToDataBase.py
-Takes the output from compressInitialData.py and writes the data after processing into the database. Further information in "3. Write Data To Database"
+Takes the output from compressInitialData.py and writes the data after processing into the database. Further information in "3. Write Data To Database".
+
 #### initDataProcessingSimulation.sh
 Enables to run writeCarrierDataToDataBase.py & compressInitialData.py simultaneously
+
 #### setConstants.py
 File that contains variables that are used in both files. Is currently a dummy file until the settings can be set through the frontend.
 
