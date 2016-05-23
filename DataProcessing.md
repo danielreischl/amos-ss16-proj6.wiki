@@ -21,7 +21,7 @@ The data is compressed directly after mapping it to the carriers and before expo
 After mapping to the carrier the data for every  time stamp has the following structure. This is a short example how the data could look like for a carrier X:
 
 | time (in ms) | Position Absolute (in mm) | Energy consumption (in W) | Drive |
-| --- | --- | ---|
+| --- | --- | --- |
 | 0 | 10.213 | 42.111 | 1 |
 | 1 | 11.234 | 40.111 | 1 |
 | 2 | 12.214 | 44.111 | 2 |
@@ -31,7 +31,7 @@ After mapping to the carrier the data for every  time stamp has the following st
 After the compression from all the rows, every X-th row is kept and the data is aggregated accordingly (X being a variable). The time, position and drive are kept for the X-th row and the energy consumption is cumulated over the deleted timestamps. In the example for X=2 the data would look like this after the compression:
 
 | time (in ms) | Position Absolute (in mm) | Energy consumption (in W) | Drive |
-| --- | --- | ---|
+| --- | --- | --- |
 | 0 | 10.213 | 82.222 | 1 |
 | 2 | 12.214 | 83.222 | 2 |
 | 4 | 13.932 | 49.111 | 2 |
