@@ -33,7 +33,8 @@ The Frontend (Client) can retreive csv-files from django and the database by RES
 
 Requestable Types:
 
-
+* PercentageOfConsumptionDifference (Needs: session)
+* CarrierDrillDown (Needs: session, dimension)
 
 # How to test it locally without building the whole project
 
