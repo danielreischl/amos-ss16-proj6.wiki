@@ -38,10 +38,38 @@ After the compression from all the rows, every X-th row is kept and the data is 
 
 ## 3. Write Data to Database
 
+After the compression of the data, every csv is read into the database. Therefore it firstly reads out the filename the following values:
+
+* Session
+* Carrier
+* Iteration
+
+Additional the data from the csv will also be read in:
+
+* Time (in ms)
+* Position Absolute (in mm)
+* Energy consumption (in W)
+* Drive 
+
+In a third step the additional values are calculated:
+
+* Speed (in mm/ms): (Position Absoulte 2 - Position Absoulte 1) / (Time 2 - Time 1)
+* Acceleration (in mm/ms²): (Speed2 - Speed1) / (time2 - time1)
+
+All of these information are getting stored in the database afterwards. For more Information on the database structure: [Database Schema (Table 1)](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
+
+Afterwards the iteration values are calculated:
+
+* Average Speed
+* Average Acceleration
+* Total Energy Consumption
+* Average Energy Consumption
+
+These measuers in additon to session, carrier, iteration are also stored in the database. For more Information on the database structure: [Database Schema (Table 2)](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
 ## 4. Terminating writeCarrierDataToDataBase.py
 
-In reality this script should run the whole time. But to save ressources in this project, a simple termination option was implemented. On Startup compressInitialData.py creates Running.txt and deletes it after the data simulation is terminated. This enables to terminate writeCarrierDataToDataBase.py. As soon as compressInitialData.py is terminated, the Running.txt is deleted and as soon as writeCarrierDataToDataBase.py doesn't find Running.txt anymore it terminates. 
+In reality this script should run the whole time. But to save ressources in this project, a simple termination option was implemented. On Startup compressInitialData.py creates Running.txt and deletes it after the data simulation is terminated. This enables to terminate writeCarrierDataToDataBase.py. As soon as compressInitialData.py is terminated, Running.txt is deleted and as soon as writeCarrierDataToDataBase.py doesn't find Running.txt anymore it terminates. 
 
 
 ## 5. Logging
