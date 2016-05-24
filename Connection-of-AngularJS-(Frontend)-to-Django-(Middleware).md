@@ -1,12 +1,14 @@
-The Frontend (Client) can retreive data from django and the database by REST. Therefor the following URL can be used.
+# Values
 
-`django/helloWorld/values?session=X&carrier=Y&iteration=Z&value=requestedValue`
+The Frontend (Client) can retreive value from django and the database by REST. Therefore the following URL can be used.
+
+`django/helloWorld/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
 
 X = Requested Session
 Y = Requested Carrier
 Z = Requested Iteration
 
-Requestable Values:
+Requestable Values (requestedValue):
 
 * **amountOfCarriers** (amount of carriers-> X,Y,Z have to be set but values don't matter)
 * **lastIteration** (last Iteration of a carrier at a specific session -> Iteration has to be set but value doesn't matter)
@@ -18,8 +20,22 @@ Requestable Values:
 
 _At the moment just these values can be received. In the future, requesting csv export will be added._
 
+# CSV Files (To be implemented)
 
-### How to test it locally without building the whole project
+The Frontend (Client) can retreive csv-files from django and the database by REST. Therefore the following URL can be used.
+
+`django/helloWorld/csv.request?session=X&carrier=Y&iteration=Z&type=requestedtype&dimension=requestedDimension`
+
+X = Requested Session
+Y = Requested Carrier
+Z = Requested Iteration
+requestedDimension = Dimension which is requested (Speed, Acceleration, Energy, Position)
+
+Requestable Types:
+
+
+
+# How to test it locally without building the whole project
 
 Theoretically this instruction isn't necessary but it is an easy way to build django locally and test the received values. Might be helpful for testing.
 
@@ -46,4 +62,4 @@ Theoretically this instruction isn't necessary but it is an easy way to build dj
 
 #### 6. Open Browser with the following url: 
 
-`http://localhost:8000/django/helloWorld/values?session=X&carrier=Y&iteration=Z&value=requestedValue`
+`http://localhost:8000/django/helloWorld/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
