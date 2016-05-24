@@ -7,9 +7,9 @@ Visually superimposing data of different carriers so that on this basis a human 
 Compressing the size of the real-time data by sensibly reducing it
 The graphical representation is based on several key measures that enable condition monitoring:
 
-Energy consumption
-Position
-Speed
-Acceleration
+* Energy consumption
+* Position
+* Speed
+* Acceleration
 
 
