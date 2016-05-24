@@ -37,6 +37,16 @@ In the example for X=2 the data would look like this after the compression. The 
 | 2 | 12.214 | 83.222 | 2 |
 | 4 | 13.932 | 49.111 | 2 |
 
+For better visualization, the original table is displayed once more with the values highlighted accordingly: ***These values are neither deleted nor modified***; _These values are deleted and information is lost_; `These values are cumulated to a single value`.
+
+| time in ms | Position Absolute in mm | Energy consumption in W | Drive |
+| --- | --- | --- | --- |
+| ***0*** | ***10.213*** | `42.111` | ***1*** |
+| _1_ | _11.234_ | `40.111` | _1_ |
+| ***2*** | ***12.214*** | `44.111` | ***2*** |
+| _3_ | _13.012_ | `39.111` | _2_ |
+| ***4*** | ***13.932*** | `49.111` | ***2*** |
+
 ## 3. Write Data to Database
 
 After the compression of the data, every csv is read into the database. Therefore it firstly reads out the filename the following values:
