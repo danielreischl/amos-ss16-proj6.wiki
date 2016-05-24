@@ -4,9 +4,9 @@ The Frontend (Client) can retreive value from django and the database by REST. T
 
 `django/helloWorld/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
 
-X = Requested Session
-Y = Requested Carrier
-Z = Requested Iteration
+* X = Requested Session
+* Y = Requested Carrier
+* Z = Requested Iteration
 
 Requestable Values (requestedValue):
 
@@ -26,10 +26,10 @@ The Frontend (Client) can retreive csv-files from django and the database by RES
 
 `django/helloWorld/csv.request?session=X&carrier=Y&iteration=Z&type=requestedtype&dimension=requestedDimension`
 
-X = Requested Session
-Y = Requested Carrier
-Z = Requested Iteration
-requestedDimension = Dimension which is requested (Speed, Acceleration, Energy, Position)
+* X = Requested Session
+* Y = Requested Carrier
+* Z = Requested Iteration
+* requestedDimension = Dimension that is requested (Speed, Acceleration, Energy, Position)
 
 Requestable Types:
 
