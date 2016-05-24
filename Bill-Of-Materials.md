@@ -21,6 +21,8 @@
 |Material	|| Icons	-	CC-BY License
 |nginx	|	1.10.0	|	BSD License	|
 |Dygraphs	|	1.1.1	|	MIT License	|
+|Chart.js	|	2.1.3	|	MIT License	|
+
 
 #### Backend related
 
