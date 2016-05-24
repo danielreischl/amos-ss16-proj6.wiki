@@ -28,7 +28,8 @@ After mapping to the carrier the data for every  time stamp has the following st
 | 3 | 13.012 | 39.111 | 2 |
 | 4 | 13.932 | 49.111 | 2 |
 
-After the compression from all the rows, every X-th row is kept and the data is aggregated accordingly (X being a variable). The time, position and drive are kept for the X-th row and the energy consumption is cumulated over the deleted timestamps. In the example for X=2 the data would look like this after the compression:
+After the compression from all the rows, every X-th row is kept and the data is aggregated accordingly (X being a variable). The time, position and drive are kept for the X-th row. In the other rows, the data is deleted. The energy consumption is cumulated over the other timestamps and therefore not deleted. 
+In the example for X=2 the data would look like this after the compression. The values for timestamp, position and drive are only kept at each 2nd row, the other rows are deleted, while the energy consumption is cumulated over the next timestamps that will be deleted.
 
 | time (in ms) | Position Absolute (in mm) | Energy consumption (in W) | Drive |
 | --- | --- | --- | --- |
