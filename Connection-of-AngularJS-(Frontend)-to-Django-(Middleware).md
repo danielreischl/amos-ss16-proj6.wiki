@@ -2,7 +2,7 @@
 
 The Frontend (Client) can retreive value from django and the database by REST. Therefore the following URL can be used.
 
-`django/helloWorld/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
+`django/dataInterface/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
 
 * X = Requested Session
 * Y = Requested Carrier
@@ -63,4 +63,4 @@ Theoretically this instruction isn't necessary but it is an easy way to build dj
 
 #### 6. Open Browser with the following url: 
 
-`http://localhost:8000/django/helloWorld/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
+`http://localhost:8000/django/dataInterface/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
