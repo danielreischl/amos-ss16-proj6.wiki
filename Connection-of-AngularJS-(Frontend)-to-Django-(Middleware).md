@@ -24,17 +24,18 @@ _At the moment just these values can be received. In the future, requesting csv 
 
 The Frontend (Client) can retreive csv-files from django and the database by REST. Therefore the following URL can be used.
 
-`django/helloWorld/csv.request?session=X&carrier=Y&iteration=Z&type=requestedtype&dimension=requestedDimension`
+## Raw Data
 
-* X = Requested Session
-* Y = Requested Carrier
-* Z = Requested Iteration
-* requestedDimension = Dimension that is requested (Speed, Acceleration, Energy, Position)
+Raw data can be extracted with the follwoing url:
 
-Requestable Types:
+`/django/dataInterface/rawData.csv?table=tablename`
 
-* **PercentageOfConsumptionDifference **(Needs: session)
-* **CarrierDrillDown **(Needs: session, dimension)
+tablename:
+
+iteration: Extracts the table iteration
+timestamp: Extracts the table timestamp
+
+To see which values will are shown, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
 # How to test it locally without building the whole project
 
