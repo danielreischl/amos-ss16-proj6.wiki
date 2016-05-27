@@ -32,8 +32,8 @@ Raw data can be extracted with the follwoing url:
 
 tablename:
 
-iteration: Extracts the table iteration
-timestamp: Extracts the table timestamp
+* **iteration:** Extracts the table iteration
+* **timestamp:** Extracts the table timestamp
 
 To see which values will are shown, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
