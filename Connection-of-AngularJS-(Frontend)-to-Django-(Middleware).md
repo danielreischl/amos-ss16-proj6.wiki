@@ -28,7 +28,7 @@ The Frontend (Client) can retreive csv-files from django and the database by RES
 
 Raw data can be extracted with the follwoing url:
 
-`/django/dataInterface/rawData.csv?table=tablename`
+`/django/dataInterface/rawData.csv?table=**tablename**`
 
 tablename:
 
