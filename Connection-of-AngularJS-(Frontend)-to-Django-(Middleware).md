@@ -1,6 +1,8 @@
 The Frontend (Client) can communicate with the django by an API. This can be divided into three different types of communications:
 
 * [Request Values](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#request-values)
+* [Request CSV Files](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#request-csv-files)
+* [Take Actions](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#take-actions)
 
 # Request Values
 
@@ -14,20 +16,20 @@ The Frontend (Client) can retrieve values from django and the database by an API
 
 Requestable Values (requestedValue):
 
-* **amountOfCarriers** (amount of carriers -> X,Y,Z have to be set but values don't matter)
+* **amountOfCarriers** (amount of carriers -> X, Y, Z have to be set but values don't matter)
 * **lastIteration** (last Iteration of a carrier in a specific session -> Iteration has to be set but value doesn't matter)
 * **energyConsumptionAverage** (average energy consumption of a carrier in a specific session and iteration)
 * **speedAverage** (averagespeed of a carrier in a specific session and iteration)
 * **energyConsumptionTotal** (total energy consumption of a carrier in a specific session and iteration)
 * **accelerationAverage** (average acceleration of a carrier in a specific session and iteration)
-* **currentSession** (current session -> Iteration,Carrier and Session have to be set but values don't matter)
+* **currentSession** (current session -> Iteration, Carrier and Session have to be set but values don't matter)
 
-# CSV Files
+# Request CSV Files
 
 The Frontend (Client) can retrieve csv-files from django and the database by an API:
 
-* [RawData](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#raw-data)
-* Data for Average Energy Consumption Chart
+* [Raw Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#raw-data)
+* [Average Energy Consumption Chart Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#average-energy-consumption-chart-data)
 
 ## Raw Data
 
@@ -40,9 +42,11 @@ tablename:
 * **iteration:** Extracts the table iterationdata
 * **timestamp:** Extracts the table timestampdata
 
-To see which values are shown, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
+To see which values are extracted, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
-# Taking Actions
+## Average Energy Consumption Chart Data
+
+# Take Actions
 
 By calling specific urls you can also take actions.
 
