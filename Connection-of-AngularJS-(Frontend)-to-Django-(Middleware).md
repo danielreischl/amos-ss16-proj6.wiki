@@ -46,13 +46,36 @@ To see which values are extracted, have a look at the [Database Schema](https://
 
 ## Average Energy Consumption Chart Data
 
+The Average Energy Consumption Chart Data is structured like in the table below. Depending on the paramaters the csv file data changes. Currently the API just provides values for the last 10 iterations.
+
+|Iteration|Carrier 1|Carrier 2|Carrier X|
+|---|---|---|---|
+|1| 50124 | 34591 | 12342 |
+|2| 34032 | 44555 | 12441 |
+
+The url to request the csv file is:
+
+'bla'
+
+X = Requested Session
+Y = Requested Carriers (Multiple Carriers have to be divided by ',')
+Z = requested Dimension
+
+The requested Dimension can be:
+
+* 
+
+
 # Take Actions
 
-By calling specific urls you can also take actions.
+By calling specific urls you can also take the following actions:
 
-## Delete values of database tables
+* [Clear Database](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#clear-database)
+* [Start Scripts](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#start-scripts)
 
-Call the following url:
+## Clear Database
+
+By calling the following url, all values of the database can be removed. This is useful especially for testing but might also be needed to simulate the data processing.
 
 `/django/dataInterface/deleteTables.request?table=tablename` 
 
