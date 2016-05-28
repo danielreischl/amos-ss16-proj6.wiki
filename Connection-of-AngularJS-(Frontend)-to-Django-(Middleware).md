@@ -37,10 +37,6 @@ tablename:
 
 To see which values are shown, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
-# How to test it locally without building the whole project
-
-Theoretically this instruction isn't necessary but it is an easy way to build django locally and test the received values. Might be helpful for testing.
-
 # Taking Actions
 
 By calling specific urls you can also take actions.
@@ -51,9 +47,16 @@ Call the following url:
 
 `/django/dataInterface/deleteTables.request?table=tablename` 
 
+tablename:
+
 * **iteration:** Deletes all values of the table iterationdata
 * **timestamp:** Deletes all values of the table timestampdata
 * **all:** Deltes all values of the tables iterationdata and timestampdata
+
+# How to test it locally without building the whole project
+
+Theoretically this instruction isn't necessary but it is an easy way to build django locally and test the received values. Might be helpful for testing.
+
 
 #### 1. Open Command line and initialize Database
 
