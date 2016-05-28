@@ -1,6 +1,10 @@
-# Values
+The Frontend (Client) can communicate with the django by an API. This can be divided into three different types of communications:
 
-The Frontend (Client) can retreive value from django and the database by REST. Therefore the following URL can be used.
+* [Request Values](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#request-values)
+
+# Request Values
+
+The Frontend (Client) can retrieve values from django and the database by an API. Therefor the following URL can be used:
 
 `django/dataInterface/values.request?session=X&carrier=Y&iteration=Z&value=requestedValue`
 
@@ -10,19 +14,20 @@ The Frontend (Client) can retreive value from django and the database by REST. T
 
 Requestable Values (requestedValue):
 
-* **amountOfCarriers** (amount of carriers-> X,Y,Z have to be set but values don't matter)
-* **lastIteration** (last Iteration of a carrier at a specific session -> Iteration has to be set but value doesn't matter)
-* **energyConsumptionAverage** (average energy consumption of a carrier at a specific session and iteration)
-* **speedAverage** (averagespeed of a carrier at a specific session and iteration)
-* **energyConsumptionTotal** (total energy consumption of a carrier at a specific session and iteration)
-* **accelerationAverage** (average acceleration of a carrier at a specific session and iteration)
+* **amountOfCarriers** (amount of carriers -> X,Y,Z have to be set but values don't matter)
+* **lastIteration** (last Iteration of a carrier in a specific session -> Iteration has to be set but value doesn't matter)
+* **energyConsumptionAverage** (average energy consumption of a carrier in a specific session and iteration)
+* **speedAverage** (averagespeed of a carrier in a specific session and iteration)
+* **energyConsumptionTotal** (total energy consumption of a carrier in a specific session and iteration)
+* **accelerationAverage** (average acceleration of a carrier in a specific session and iteration)
 * **currentSession** (current session -> Iteration,Carrier and Session have to be set but values don't matter)
 
-_At the moment just these values can be received. In the future, requesting csv export will be added._
+# CSV Files
 
-# CSV Files (To be implemented)
+The Frontend (Client) can retrieve csv-files from django and the database by an API:
 
-The Frontend (Client) can retreive csv-files from django and the database by REST. Therefore the following URL can be used.
+* [RawData](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#raw-data)
+* Data for Average Energy Consumption Chart
 
 ## Raw Data
 
