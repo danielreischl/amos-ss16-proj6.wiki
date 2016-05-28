@@ -28,18 +28,32 @@ The Frontend (Client) can retreive csv-files from django and the database by RES
 
 Raw data can be extracted with the follwoing url:
 
-`/django/dataInterface/rawData.csv?table=**tablename**`
+`/django/dataInterface/rawData.csv?table=tablename`
 
 tablename:
 
-* **iteration:** Extracts the table iteration
-* **timestamp:** Extracts the table timestamp
+* **iteration:** Extracts the table iterationdata
+* **timestamp:** Extracts the table timestampdata
 
-To see which values will are shown, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
+To see which values are shown, have a look at the [Database Schema](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
 # How to test it locally without building the whole project
 
 Theoretically this instruction isn't necessary but it is an easy way to build django locally and test the received values. Might be helpful for testing.
+
+# Taking Actions
+
+By calling specific urls you can also take actions.
+
+## Delete values of database tables
+
+Call the following url:
+
+`/django/dataInterface/deleteTables.request?table=tablename` 
+
+* **iteration:** Deletes all values of the table iterationdata
+* **timestamp:** Deletes all values of the table timestampdata
+* **all:** Deltes all values of the tables iterationdata and timestampdata
 
 #### 1. Open Command line and initialize Database
 
