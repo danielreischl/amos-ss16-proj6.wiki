@@ -16,7 +16,7 @@ The Frontend (Client) can retrieve values from django and the database by an API
 
 Requestable Values (requestedValue):
 
-* **amountOfCarriers** (amount of carriers -> X, Y, Z have to be set but values don't matter)
+* **amountOfCarriers** (amount of carriers -> X has to be set with proper value but Y, Z have to be set without proper values)
 * **lastIteration** (last Iteration of a carrier in a specific session -> Iteration has to be set but value doesn't matter)
 * **energyConsumptionAverage** (average energy consumption of a carrier in a specific session and iteration)
 * **speedAverage** (averagespeed of a carrier in a specific session and iteration)
