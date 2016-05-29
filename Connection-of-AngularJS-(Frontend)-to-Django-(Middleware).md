@@ -91,6 +91,7 @@ By calling specific urls you can also take the following actions:
 
 * [Clear Database](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#clear-database)
 * [Start Scripts (not yet implemented)](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#start-scripts)
+* [Extract Logfiles](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#extract-log-files)
 
 ## Clear Database
 
@@ -103,6 +104,19 @@ tablename:
 * **iteration:** Deletes all values of the table iterationdata
 * **timestamp:** Deletes all values of the table timestampdata
 * **all:** Deltes all values of the tables iterationdata and timestampdata
+
+## Extract Log Files
+
+By calling the following url, logfiles can be extracted as txt-file:
+
+`/django/dataInterface/log.txt?type=X` 
+
+X = type of Logfile
+
+Type of Logfile:
+
+* **DataProcessing**: Extracts the dataProcessing log file
+
 
 # How to test it locally without building the whole project
 
