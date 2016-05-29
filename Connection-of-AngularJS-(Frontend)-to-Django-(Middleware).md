@@ -30,6 +30,7 @@ The Frontend (Client) can retrieve csv-files from django and the database by an 
 
 * [Raw Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#raw-data)
 * [Average Energy Consumption Chart Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#average-energy-consumption-chart-data)
+* [Percentages for Circle View and BarChart](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#percentages-for-circle-view-and-barchart)
 
 ## Raw Data
 
@@ -57,9 +58,9 @@ The url to request the csv file is:
 
 `django/dataInterface/averageEnergyConsumption.csv?session=X&carriers=Y&dimension=Z`
 
-X = Requested Session
-Y = Requested Carriers (Multiple Carriers have to be divided by ',')
-Z = requested Dimension
+* X = Requested Session
+* Y = Requested Carriers (Multiple Carriers have to be divided by ',')
+* Z = Requested Dimension
 
 The requested Dimension can be:
 
@@ -67,6 +68,22 @@ The requested Dimension can be:
 * **speedAverage:** Average Speed of a carrier in a specific iteration
 * **accelerationAverage:** Average Acceleration of a carrier in a specific iteration
 * **energyConsumptionAverage:** Average Energy Consumption of a carrier in a specific iteration
+
+## Percentages for Circle View and BarChart
+
+To get the percentages which are shown in the CircleView and Barchart the following url has to be used:
+
+`django/dataInterface/percentages.csv?session=X`
+
+X = Requested Session
+
+The output CSV-File looks like this:
+
+|Carrier 1| Carrier 2| Carrier 3|
+|---|---|---|
+|0.98|0.34|0.56|
+
+These values are calculated by the Total Energy Consumption of the last iteration divided by the Total Energy Consumption of the first iteration
 
 # Take Actions
 
