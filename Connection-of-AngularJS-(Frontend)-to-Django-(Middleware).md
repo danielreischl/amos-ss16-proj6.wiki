@@ -55,7 +55,7 @@ The Average Energy Consumption Chart Data is structured like in the table below.
 
 The url to request the csv file is:
 
-'bla'
+`django/dataInterface/averageEnergyConsumption.csv?session=X&carriers=Y&dimension=Z`
 
 X = Requested Session
 Y = Requested Carriers (Multiple Carriers have to be divided by ',')
@@ -63,15 +63,17 @@ Z = requested Dimension
 
 The requested Dimension can be:
 
-* 
-
+* **energyConsumptionTotal:** Total Energy Consumption of carrier in a specific iteration
+* **speedAverage:** Average Speed of a carrier in a specific iteration
+* **accelerationAverage:** Average Acceleration of a carrier in a specific iteration
+* **energyConsumptionAverage:** Average Energy Consumption of a carrier in a specific iteration
 
 # Take Actions
 
 By calling specific urls you can also take the following actions:
 
 * [Clear Database](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#clear-database)
-* [Start Scripts](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#start-scripts)
+* [Start Scripts (not yet implemented)](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#start-scripts)
 
 ## Clear Database
 
