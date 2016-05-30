@@ -5,7 +5,6 @@
 |Python |	2.7.9 |	PSF License |
 |Numpy |	1.11 |	BSD License |
 |Pandas |	0.18 |	numpydoc License |
-|SciPy |	0.17.1 |	BSD License |
 |SQLAlchemy | 1.0.0 | MIT License |
 |libatlas-base-dev |	3.10.2-9 |	BSD License |
 
