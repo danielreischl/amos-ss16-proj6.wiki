@@ -7,6 +7,7 @@
 |Pandas |	0.18 |	numpydoc License |
 |SQLAlchemy | 1.0.0 | MIT License |
 |libatlas-base-dev |	3.10.2-9 |	BSD License |
+|django-bower| 5.1.0 | BSD License|
 
 #### Frontend related
 
