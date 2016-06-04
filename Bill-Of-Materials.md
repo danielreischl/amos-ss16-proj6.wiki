@@ -23,6 +23,9 @@
 |Dygraphs	|	1.1.1	|	MIT License	|
 |Chart.js	|	2.1.3	|	MIT License	|
 |Papa Parse     |       4.1     |       MIT License     |
+|Node.js | 6.0.0 | MIT License|
+|npm | 3.8.7 |Artistic License 2.0|
+|Bower| 1.7.9 | MIT License|
 
 #### Backend related
 
