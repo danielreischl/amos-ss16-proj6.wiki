@@ -15,14 +15,17 @@
 --- | ---  | ---  |
 |Javascript	| 1.8.2	|	CC-BY-SA 2.5	|
 |Django	|	1.9.5	|	BSD License	|
-|AngularJS	| 	1.5.5	|	MIT License	|
-|angular-route.min.js	|	1.5.5	|MIT License	|
-|angular_material	|	1.1.0	|	MIT License	|
+|AngularJS	| 	1.5.6	|	MIT License	|
+|angular-route	|	1.5.6	|MIT License	|
+|angular_material	|	1.0.9	|	MIT License	|
+|angular-aria | 1.5.6| MIT License|
+|angular-messages|1.5.6 | MIT License|
+|angular-animate|1.5.6|MIT License|
 |Material	|| Icons	-	CC-BY License
 |nginx	|	1.10.0	|	BSD License	|
 |Dygraphs	|	1.1.1	|	MIT License	|
-|Chart.js	|	2.1.3	|	MIT License	|
-|Papa Parse     |       4.1     |       MIT License     |
+|Chart.js	|	2.1.4	|	MIT License	|
+|Papa Parse     |       4.1.2     |       MIT License     |
 |Node.js | 6.0.0 | MIT License|
 |npm | 3.8.7 |Artistic License 2.0|
 |Bower| 1.7.9 | MIT License|
