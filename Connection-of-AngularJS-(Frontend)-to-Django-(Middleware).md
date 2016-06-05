@@ -47,7 +47,7 @@ To see which values are extracted, have a look at the [Database Schema](https://
 
 ## Average Energy Consumption Chart Data
 
-The Average Energy Consumption Chart Data is structured like in the table below. Depending on the paramaters the csv file data changes. Currently the API just provides values for the last 10 iterations.
+The Average Energy Consumption Chart Data is structured like in the table below. Depending on the paramaters the csv file data changes.
 
 |Iteration|Carrier 1|Carrier 2|Carrier X|
 |---|---|---|---|
@@ -56,11 +56,12 @@ The Average Energy Consumption Chart Data is structured like in the table below.
 
 The url to request the csv file is:
 
-`django/dataInterface/averageEnergyConsumption.csv?session=X&carriers=Y&dimension=Z`
+`django/dataInterface/averageEnergyConsumption.csv?session=X&carriers=Y&dimension=Z&type=A`
 
 * X = Requested Session
 * Y = Requested Carriers (Multiple Carriers have to be divided by ',')
 * Z = Requested Dimension
+* A = Requested Type
 
 The requested Dimension can be:
 
@@ -68,6 +69,11 @@ The requested Dimension can be:
 * **speedAverage:** Average Speed of a carrier in a specific iteration
 * **accelerationAverage:** Average Acceleration of a carrier in a specific iteration
 * **energyConsumptionAverage:** Average Energy Consumption of a carrier in a specific iteration
+
+The requested Type can be:
+
+* **all:** Returns data for all iterations
+* **last10:** Returns data for the last 10 iterations
 
 ## Percentages for Circle View and BarChart
 
