@@ -17,7 +17,7 @@
 |Django	|	1.9.5	|	BSD License	|
 |AngularJS	| 	1.5.6	|	MIT License	|
 |angular-route	|	1.5.6	|MIT License	|
-|angular_material	|	1.0.9	|	MIT License	|
+|angular_material	|	1.1.0RC5	|	MIT License	|
 |angular-aria | 1.5.6| MIT License|
 |angular-messages|1.5.6 | MIT License|
 |angular-animate|1.5.6|MIT License|
