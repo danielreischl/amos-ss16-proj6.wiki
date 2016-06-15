@@ -109,7 +109,8 @@ tablename:
 
 * **iteration:** Deletes all values of the table iterationdata
 * **timestamp:** Deletes all values of the table timestampdata
-* **all:** Deltes all values of the tables iterationdata and timestampdata
+* **sessiondata:** Deletes all values of the table sessiondata
+* **all:** Deltes all values of the tables sessiondata, iterationdata and timestampdata
 
 ## Extract Log Files
 
