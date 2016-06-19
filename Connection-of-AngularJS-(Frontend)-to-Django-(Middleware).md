@@ -110,7 +110,13 @@ tablename:
 * **iteration:** Deletes all values of the table iterationdata
 * **timestamp:** Deletes all values of the table timestampdata
 * **sessiondata:** Deletes all values of the table sessiondata
-* **all:** Deltes all values of the tables sessiondata, iterationdata and timestampdata
+* **all:** Deletes all values of the tables sessiondata, iterationdata and timestampdata
+
+## Start Scripts
+
+By calling the following url, the data processing scripts are started and another csv file is loaded:
+
+`/django/dataInterface/simulation.start?amountOfCarriers=X&` 
 
 ## Extract Log Files
 
