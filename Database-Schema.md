@@ -9,7 +9,7 @@
 |session | Integer | Integer of the current session in which a carrier is in the system|
 |carrier | Integer | Integer that identifies the carrier|
 |iteration | Integer | Integer of the current Iteration in which a carrier is in the system|
-|timeStamp | Integer | The time (in ms) from the **beginning of the current Iteration** for the particular carrier (starts at 0 every time the carrier enters the production line|
+|timeStamp | Integer | The time (in ms) from the **beginning of the current Iteration** for the particular carrier (starts at 0 every time the carrier enters the production line) |
 |timeAbsolute | Integer | The time (in ms) from the **start of the Recording** that the data is recorded |
 |drive | Integer | The drive that the carrier was on when this timeStamp was recorded|
 |positionAbsolute | Float | The absolute position (relative to the beginning of the first drive, in mm) that the carrier is at|
