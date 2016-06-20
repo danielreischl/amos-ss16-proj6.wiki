@@ -31,7 +31,7 @@ The Frontend (Client) can retrieve csv-files from django and the database by an 
 * [Raw Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#raw-data)
 * [Average Energy Consumption Chart Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#average-energy-consumption-chart-data)
 * [Percentages for Circle View and BarChart](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#percentages-for-circle-view-and-barchart)
-* [Absolute Time Data]
+* [Absolute Time Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#absolute-time-data)
 
 ## Raw Data
 
