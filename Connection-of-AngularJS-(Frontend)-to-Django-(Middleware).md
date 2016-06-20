@@ -31,6 +31,7 @@ The Frontend (Client) can retrieve csv-files from django and the database by an 
 * [Raw Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#raw-data)
 * [Average Energy Consumption Chart Data](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#average-energy-consumption-chart-data)
 * [Percentages for Circle View and BarChart](https://github.com/AMOSus/amos-ss16-proj6/wiki/Connection-of-AngularJS-(Frontend)-to-Django-(Middleware)#percentages-for-circle-view-and-barchart)
+* [Absolute Time Data]
 
 ## Raw Data
 
@@ -90,6 +91,31 @@ The output CSV-File looks like this:
 |0.98|0.34|0.56|
 
 These values are calculated by the Total Energy Consumption of the last iteration divided by the Total Energy Consumption of the first iteration
+
+## Absolute Time Data
+
+The Absolute Time Data is structured like in the table below. Depending on the paramaters the csv file data changes.
+
+|Absolute Time Stamp (in ms)|Carrier 1|Carrier 2|Carrier X|
+|---|---|---|---|
+|1| 50124 | 34591 | 12342 |
+|2| 34032 | 44555 | 12441 |
+
+The url to request the csv file is:
+
+`djhttps://osr-amos.cs.fau.de/ss16/proj6-test/django/dataInterface/continuousDataAbsoluteTime.csv?carriers=Y&iterations=A&dimension=Z&session=X`
+
+* X = Requested Session
+* Y = Requested Carriers (Multiple Carriers have to be divided by ',')
+* Z = Requested Dimension
+* A = Requested Iterations
+
+The requested Dimension can be:
+
+* ** positionAbsolute:** The absolute position (relative to the beginning of the first drive, in mm) that the carrier is at
+* ** speed:** The speed that the carrier has at that timeStamp (derived from the positionAbsolute and the timeStamps)
+* ** acceleration:** The acceleration that the carrier has at that timeStamp (derived from the positionAbsolute and the timeStamps)
+* ** energyConsumption:** The total amount of energy consumed by the carrier since the last timeStamp (in W)
 
 # Take Actions
 
