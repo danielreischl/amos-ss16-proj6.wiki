@@ -40,7 +40,7 @@ In the example for X=2 the data would look like this after the compression. The 
 For better visualization, the original table is displayed once more with the values highlighted accordingly: ***These values are neither deleted nor modified***; _These values are deleted and information is lost_; `These values are cumulated to a single value`.
 
 | time in ms | Position Absolute in mm | Energy consumption in W | Drive | time absolute in ms |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | ***0*** | ***10.213*** | `42.111` | ***1*** | ***0*** |
 | _1_ | _11.234_ | `40.111` | _1_ |
 | ***2*** | ***12.214*** | `44.111` | ***2*** | ***2*** |
