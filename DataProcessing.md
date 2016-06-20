@@ -42,9 +42,9 @@ For better visualization, the original table is displayed once more with the val
 | time in ms | Position Absolute in mm | Energy consumption in W | Drive | time absolute in ms |
 | --- | --- | --- | --- | --- |
 | ***0*** | ***10.213*** | `42.111` | ***1*** | ***0*** |
-| _1_ | _11.234_ | `40.111` | _1_ |
+| _1_ | _11.234_ | `40.111` | _1_ | _1_ |
 | ***2*** | ***12.214*** | `44.111` | ***2*** | ***2*** |
-| _3_ | _13.012_ | `39.111` | _2_ |
+| _3_ | _13.012_ | `39.111` | _2_ | _3_ |
 | ***4*** | ***13.932*** | `49.111` | ***2*** | ***4*** |
 
 ## 3. Write Data to Database
