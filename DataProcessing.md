@@ -20,32 +20,32 @@ The data is compressed directly after mapping it to the carriers and before expo
 
 After mapping to the carrier the data for every  time stamp has the following structure. This is a short example how the data could look like for a carrier X:
 
-| time in ms | Position Absolute in mm | Energy consumption in W | Drive |
-| --- | --- | --- | --- |
-| 0 | 10.213 | 42.111 | 1 |
-| 1 | 11.234 | 40.111 | 1 |
-| 2 | 12.214 | 44.111 | 2 |
-| 3 | 13.012 | 39.111 | 2 |
-| 4 | 13.932 | 49.111 | 2 |
+| time in ms | Position Absolute in mm | Energy consumption in W | Drive | Time Absolute |
+| --- | --- | --- | --- | --- |
+| 0 | 10.213 | 42.111 | 1 | 0 |
+| 1 | 11.234 | 40.111 | 1 | 1 |
+| 2 | 12.214 | 44.111 | 2 | 2 |
+| 3 | 13.012 | 39.111 | 2 | 3 |
+| 4 | 13.932 | 49.111 | 2 | 4 |
 
-After the compression from all the rows, every X-th row is kept and the data is aggregated accordingly (X being a variable). The time, position and drive are kept for the X-th row. In the other rows, the data is deleted. The energy consumption is cumulated over the other timestamps and therefore not deleted. 
+After the compression from all the rows, every X-th row is kept and the data is aggregated accordingly (X being a variable). The time, position, drive and the time absolute are kept for the X-th row. In the other rows, the data is deleted. The energy consumption is cumulated over the other timestamps and therefore not deleted. 
 In the example for X=2 the data would look like this after the compression. The values for timestamp, position and drive are only kept at each 2nd row, the other rows are deleted, while the energy consumption is cumulated over the next timestamps that will be deleted.
 
-| time (in ms) | Position Absolute (in mm) | Energy consumption (in W) | Drive |
-| --- | --- | --- | --- |
-| 0 | 10.213 | 82.222 | 1 |
-| 2 | 12.214 | 83.222 | 2 |
-| 4 | 13.932 | 49.111 | 2 |
+| time in ms | Position Absolute in mm | Energy consumption in W | Drive | time absolute |
+| --- | --- | --- | --- | --- |
+| 0 | 10.213 | 82.111 | 1 | 0 |
+| 2 | 12.214 | 83.111 | 2 | 2 |
+| 4 | 13.932 | 49.111 | 2 | 4 |
 
 For better visualization, the original table is displayed once more with the values highlighted accordingly: ***These values are neither deleted nor modified***; _These values are deleted and information is lost_; `These values are cumulated to a single value`.
 
-| time in ms | Position Absolute in mm | Energy consumption in W | Drive |
+| time in ms | Position Absolute in mm | Energy consumption in W | Drive | time absolute in ms |
 | --- | --- | --- | --- |
-| ***0*** | ***10.213*** | `42.111` | ***1*** |
+| ***0*** | ***10.213*** | `42.111` | ***1*** | ***0*** |
 | _1_ | _11.234_ | `40.111` | _1_ |
-| ***2*** | ***12.214*** | `44.111` | ***2*** |
+| ***2*** | ***12.214*** | `44.111` | ***2*** | ***2*** |
 | _3_ | _13.012_ | `39.111` | _2_ |
-| ***4*** | ***13.932*** | `49.111` | ***2*** |
+| ***4*** | ***13.932*** | `49.111` | ***2*** | ***4*** |
 
 ## 3. Write Data to Database
 
@@ -60,7 +60,8 @@ Additional the data from the csv will also be read in:
 * Time (in ms)
 * Position Absolute (in mm)
 * Energy consumption (in W)
-* Drive 
+* Drive
+* Time absolute (in ms)
 
 In a third step the additional values are calculated:
 
