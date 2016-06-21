@@ -29,6 +29,7 @@
 |Node.js | 6.0.0 | MIT License|
 |npm | 3.8.7 |Artistic License 2.0|
 |Bower| 1.7.9 | MIT License|
+|Bootstrap| 3.3.6 | MIT License|
 
 #### Backend related
 
