@@ -30,3 +30,14 @@
 |accelerationAverage | Float | The average acceleration of a carrier in one iteration|
 |energyConsumptionTotal | Float | The total energy Consumption of a carrier in one iteration|
 |energyConsumptionAverage | Float | The average energy Consumption of a carrier in one iteration|
+
+## Database Table 2: SessionData
+**This table stores all the data that is relevant for a session**
+
+|Name | Data Type | Description|
+| --- | --- | --- |
+|id | AutoField | ID (It is not necessary to explicitly declare a primary key when using django models)|
+|session | Integer | the session|
+|fileName| string| name of the file the session is loaded from|
+|amountOfCarriers| Integer |Amount of Carriers |
+|stats|boolean |true if processd |
