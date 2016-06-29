@@ -13,4 +13,5 @@ The graphical representation is based on several key measures that enable condit
 * Acceleration
 
 For further information this video may also be of your interest:
+
 https://www.youtube.com/watch?v=4dmA1QtAUzo
