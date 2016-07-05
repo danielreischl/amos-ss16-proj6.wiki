@@ -49,3 +49,7 @@ Continuous Energy Consumption View is a line chart view which represents the ene
 **Average Energy Consumption View**
 
 Average Energy Consumption View is a line chart view which represents the avg. energy consumed by the selected carriers for selected iterations. The Y axis of this graph is the avg. enrgy value and the X axis is the iteration. Alternatively, the same graph can also display avg. speed and avg. acceleration over the selected iterations.
+
+**Flexibility Measure**
+
+The Flexibility Measure is the average of the deviation of Carrier speeds from the mean Carrier speeds over all timestamps where more than one carrier is on the Conveyor Belt. In other words: For every time stamp when at least two Carriers are moving at the same time on the Conveyor Belt, their speed deviation is calculated. The Flexibility Measure averages this measure over all Time Stamps. This results in a lower measure, when the carriers are moving equally fast for a longer time, a higher measure, when the carriers are moving at more different speeds more often, and in the measure being zero when only one carrier is selected. The dimension of the measure is the same as the speed of the Carriers. For better visualization the measure is later multiplied by 100 and rounded after the first two digits.
