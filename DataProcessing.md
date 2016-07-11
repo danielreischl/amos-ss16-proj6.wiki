@@ -34,36 +34,34 @@ The data is compressed directly after mapping it to the carriers. After a carrie
 
 2. In this step the last 200 TS get deleted from the carrierData array get deleted, as the energy consumption spikes up (to 150% - 300% of the average) in the last 0,2 seconds of the iteration, when the carrier accelerates to quickly leave the conveyor belt. This timeframe is deleted in order to reduce bias when identifying carrier contamination.
 
-3. The 3rd step is the main compression process.
+3. The 3rd step is the main compression process. This function iterates through all TS of the carrierData[carrier][dimension][TS] array (i). The compression has the goal to get the data to a consistent form with all (relative) TS as a multiple of the KEEP_EVERY_X_ROW compression constant K. Before the compression the data looks like this:
 
-After mapping to the carrier the data for every  time stamp has the following structure. This is a short example how the data could look like for a carrier X:
-
-| time in ms | Position Absolute in mm | Energy consumption in W | Drive | Time Absolute |
+Before the compression the obtained data may look like this:
+| TS | absolute position | energy consumption | Drive | absolute time |
 | --- | --- | --- | --- | --- |
-| 0 | 10.213 | 42.111 | 1 | 0 |
-| 1 | 11.234 | 40.111 | 1 | 1 |
-| 2 | 12.214 | 44.111 | 2 | 2 |
-| 3 | 13.012 | 39.111 | 2 | 3 |
-| 4 | 13.932 | 49.111 | 2 | 4 |
+| 100 | 10.1 | 1.1 | 1 | 100 |
+| 102 | 10.2 | 1.2 | 1 | 102 |
+| 104 | 10.4 | 1.3 | 2 | 104 |
+| 109 | 10.9 | 1.4 | 2 | 109 |
+| 110 | 11.0 | 1.5 | 2 | 110 |
 
-After the compression from all the rows, every X-th row is kept and the data is aggregated accordingly (X being a variable). The time, position, drive and the time absolute are kept for the X-th row. In the other rows, the data is deleted. The energy consumption is cumulated over the other timestamps and therefore not deleted. 
-In the example for X=2 the data would look like this after the compression. The values for timestamp, position and drive are only kept at each 2nd row, the other rows are deleted, while the energy consumption is cumulated over the next timestamps that will be deleted.
+It has to be noted that the (relative) TS haven't been calculated as they are still equal to the absolute time. Also, some TS are missing due to the noted mapping problems. After the compression the data of this example looks like this for K = 2.
 
-| time in ms | Position Absolute in mm | Energy consumption in W | Drive | time absolute |
+| TS | absolute position | energy consumption | Drive | absolute time |
 | --- | --- | --- | --- | --- |
-| 0 | 10.213 | 82.111 | 1 | 0 |
-| 2 | 12.214 | 83.111 | 2 | 2 |
-| 4 | 13.932 | 49.111 | 2 | 4 |
+| 0 | 10.1 | 1.1 | 1 | 100 |
+| 2 | 10.2 | 1.2 | 1 | 102 |
+| 4 | 10.4 | 1.3 | 2 | 104 |
+| 6 | 10.6 | 1.4 | 2 | 106 |
+| 8 | 10.8 | 1.4 | 2 | 108 |
+| 10 | 11.0 | 1.5 | 2 | 110 |
 
-For better visualization, the original table is displayed once more with the values highlighted accordingly: ***These values are neither deleted nor modified***; _These values are deleted and information is lost_; `These values are cumulated to a single value`.
+The timestamps are now relative, starting from 0, which is the moment that the carrier entered the conveyor belt. With K = 2  the energy consumption of every two succeeding timestamps is averaged and gets written to the TS of which TS is dividable by K. Timestamps where TS is not dividable by K (every odd number in this case) are deleted. However, due to the missing timestamps two different scenarios may occur.
 
-| time in ms | Position Absolute in mm | Energy consumption in W | Drive | time absolute in ms |
-| --- | --- | --- | --- | --- |
-| ***0*** | ***10.213*** | `42.111` | ***1*** | ***0*** |
-| _1_ | _11.234_ | `40.111` | _1_ | _1_ |
-| ***2*** | ***12.214*** | `44.111` | ***2*** | ***2*** |
-| _3_ | _13.012_ | `39.111` | _2_ | _3_ |
-| ***4*** | ***13.932*** | `49.111` | ***2*** | ***4*** |
+1. The timestamp which is dividable by K doesn't have all K timestamps so that the energy consumption can't get averaged by dividing by K. In this case the energy consumption is calculated by the amount of rows in that category. In this case only divided by one.
+2- When looking for the next timestamp that is dividable by K, the next TS is higher than the next multiple of K. In this case the timestamp has to interpolated. For interpolating the energy: since the energy of the previous timestamp was already used for calculating the prior TS, the energy consumption is assumed to be constant and the energy consumption of the current timestamp is taken. The position is linearly interpolated between the last and the current TS. The drive and the absolute time value just also get copied from the current time stamp value.
+
+Because the compression has to interpolate these missing timestamps, the energy consumption is slightly changed from the original data file. In order to still ensure that the average and total energy consumption for an iteration are constant, the total energy consumption is already calculated during this compression procedure as well. It is arguable, whether the original data file is also not optimal because the energy consumption in reality does not have missing TS. But, calculating the average and total energy consumption after compression is dependent of the compression parameter K. Because, if K is smaller, then more timestamps have to interpolated, changing the energy consumption more. Therefore, there energy consumption is calculated based on the energy values before the compression.
 
 ## 3. Write Data to Database
 
@@ -92,8 +90,6 @@ Afterwards the iteration values are calculated:
 
 * Average Speed
 * Average Acceleration
-* Total Energy Consumption
-* Average Energy Consumption
 
 These measuers in additon to session, carrier, iteration are also stored in the database. For more Information on the database structure: [Database Schema (Table 2)](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
