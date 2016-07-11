@@ -37,6 +37,7 @@ The data is compressed directly after mapping it to the carriers. After a carrie
 3. The 3rd step is the main compression process. This function iterates through all TS of the carrierData[carrier][dimension][TS] array (i). The compression has the goal to get the data to a consistent form with all (relative) TS as a multiple of the KEEP_EVERY_X_ROW compression constant K. Before the compression the data looks like this:
 
 Before the compression the obtained data may look like this:
+
 | TS | absolute position | energy consumption | Drive | absolute time |
 | --- | --- | --- | --- | --- |
 | 100 | 10.1 | 1.1 | 1 | 100 |
