@@ -27,7 +27,7 @@ There are two problems that lead to missing time stamps during the mapping proce
 
 These missing time stamps have to interpolated in order to ensure consistent graphs visualization and data export. When having different missing values for certain TS there are visualization errors when drawing the graphs and missing values in the exported data tables. The interpolation is done in the compression phase.
 
-## 2. Compress Data
+## 3. Compress Data
 The data is compressed directly after mapping it to the carriers. After a carrier has "left" the last drive, the 2d data array consisting of carrierData[carrier][dimension][TS] gets compressed. The compression follows these steps:
 
 1. The first step is to roll up the data to the first TS where the position and energy consumption is not equal to zero. This ensures that the first TS of the array is the TS where the carrier started its run through the conveyor belt. 
@@ -64,7 +64,7 @@ The timestamps are now relative, starting from 0, which is the moment that the c
 
 Because the compression has to interpolate these missing timestamps, the energy consumption is slightly changed from the original data file. In order to still ensure that the average and total energy consumption for an iteration are constant, the total energy consumption is already calculated during this compression procedure as well. It is arguable, whether the original data file is also not optimal because the energy consumption in reality does not have missing TS. But, calculating the average and total energy consumption after compression is dependent of the compression parameter K. Because, if K is smaller, then more timestamps have to interpolated, changing the energy consumption more. Therefore, there energy consumption is calculated based on the energy values before the compression.
 
-## 3. Write Data to Database
+## 4. Write Data to Database
 
 After the compression of the data, every csv is read into the database. Therefore it firstly reads out the filename the following values:
 
@@ -94,11 +94,11 @@ Afterwards the iteration values are calculated:
 
 These measuers in additon to session, carrier, iteration are also stored in the database. For more Information on the database structure: [Database Schema (Table 2)](https://github.com/AMOSus/amos-ss16-proj6/wiki/Database-Schema)
 
-## 4. Terminating writeCarrierDataToDataBase.py
+## 5. Terminating writeCarrierDataToDataBase.py
 
 In reality this script should run the whole time. But to save ressources in this project, a simple termination option was implemented. On Startup compressInitialData.py creates Running.txt and deletes it after the data simulation is terminated. This enables to terminate writeCarrierDataToDataBase.py. As soon as compressInitialData.py is terminated, Running.txt is deleted and as soon as writeCarrierDataToDataBase.py doesn't find Running.txt anymore it terminates. 
 
 
-## 5. Logging
+## 6. Logging
 
 Both scripts compressInitialData.py and writeCarrierDataToDataBase.py are writing simultaneously logs into the file "DataProcessing.log". This file should later be read in by the frontend to visualize the progress of the scripts.
